@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "866380060733",
+    "project_id": "druktunes",
+    "storage_bucket": "druktunes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866380060733:android:ac803602cfb75b56513254",
+        "android_client_info": {
+          "package_name": "com.example.musicplatform"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866380060733-p2afqie9lpr02btrne96fi1bchilpm8c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.musicplatform",
+            "certificate_hash": "5d7d04910b6ad07878a52e8faae42afcaac366b1"
+          }
+        },
+        {
+          "client_id": "866380060733-v9ije2h5es2slo1q9vogogn6f268ealg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwWF_op1O7bFfTrcuOpJB_Us8ThDob5f0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866380060733-v9ije2h5es2slo1q9vogogn6f268ealg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "866380060733-oqgf0hcd8riuc0ou5bvtd6bteh402pfc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.musicplatform"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
